@@ -1,4 +1,6 @@
+
 import 'dart:io';
+
 
 void main() {
   // Se solicita el número de personas al usuario (NP)

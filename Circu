@@ -1,0 +1,16 @@
+import 'dart:io';
+import 'dart:math';
+
+void main() {
+  stdout.write('Ingresa el radio del círculo: ');
+  String? input = stdin.readLineSync();
+  double? radio = double.tryParse(input ?? '');
+
+  if (radio == null || radio < 0) {
+    print('Error: ingresa un número válido mayor o igual a 0.');
+    return;
+  }
+
+  double circunferencia = 2 * pi * radio;
+  print('La circunferencia es: ${circunferencia.toStringAsFixed(2)}');
+}
